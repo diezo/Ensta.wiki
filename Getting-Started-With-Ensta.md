@@ -9,7 +9,7 @@ To install this library using python's package manager, open terminal and run th
 $ pip install ensta
 ```
 
-If you face any problems while using this package, then please make sure you already have the latest version of this package. To update ensta, run:
+If you face any problems while using this package, then please make sure you already have the latest version of this package before opening an issue on github or messaging me in discord. To update ensta, run:
 ```
 $ pip install ensta --upgrade
 ```
