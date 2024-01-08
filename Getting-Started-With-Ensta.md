@@ -22,6 +22,17 @@ This class doesn't require any type of login and can be used to fetch public dat
 1. Fetching profile details of users
 2. Fetching posts of public accounts
 
+```py
+from ensta import Guest
+
+guest = Guest()  # no login required
+
+profile = guest.profile("cristiano")  # returns Profile Object
+
+print(profile.follower_count)
+print(profile.biography)
+```
+
 #### Limitations:
 Guest class doesn't always work especially if you make too many requests in a short amount of time or your IP Address is flagged by Instagram. To overcome such problems, you may choose any one option out of these two:
 1. Use proxies, specially paid ones as free proxies do not always work.
@@ -33,24 +44,10 @@ While initialising this class, you need to pass your Instagram **username** and 
 2. Fetching someone's profile details.
 3. Getting details of users followed by a user.
 
-## Code
-#### Host Class
 ```py
 from ensta import Host
 
 host = Host(username, password)  # log into your account
 
 host.follow("cristiano") # returns True or False (successfully followed or not)
-```
-
-#### Guest Class
-```py
-from ensta import Guest
-
-guest = Guest()  # no login required
-
-profile = guest.profile("cristiano")  # returns Profile Object
-
-print(profile.follower_count)
-print(profile.biography)
 ```
