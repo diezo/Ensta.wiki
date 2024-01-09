@@ -1,1 +1,1 @@
-**Jump to:** [**Getting Started**](https://github.com/diezo/Ensta/wiki/Getting-Started-With-Ensta)
+**Jump to:** [**Getting started with ensta**](https://github.com/diezo/Ensta/wiki/Getting-Started-With-Ensta)
