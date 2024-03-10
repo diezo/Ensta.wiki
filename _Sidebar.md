@@ -1,2 +1,0 @@
-<!--1. [**Getting Started - Ensta**](https://github.com/diezo/Ensta/wiki/Getting-Started-With-Ensta)
-2. [**Host Class - Documentation**](https://github.com/diezo/Ensta/wiki/Host-Class-%E2%80%90-Documentation)-->
